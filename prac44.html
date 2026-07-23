@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanban Board</title>
+
+  <link rel="stylesheet" href="prac44.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <header>
+
+      <h1>
+        <i class="fa-solid fa-table-columns"></i>
+        Kanban Board
+      </h1>
+
+    </header>
+
+    <div class="task-box">
+
+      <input type="text" id="taskInput" placeholder="Enter Task">
+
+      <button id="addBtn" onclick="addtask()">
+        <i class="fa-solid fa-plus"></i>
+        Add Task
+      </button>
+
+    </div>
+
+    <div class="board">
+
+      <!-- TO DO -->
+
+      <div class="column">
+
+        <h2>
+          📋 To Do
+          <span id="todoCount">0</span>
+        </h2>
+
+        <div class="task-list" id="todo">
+
+
+        </div>
+
+      </div>
+
+      <!-- IN PROGRESS -->
+
+      <div class="column">
+
+        <h2>
+          🚀 In Progress
+          <span id="progressCount">0</span>
+        </h2>
+
+        <div class="task-list" id="progress">
+
+        </div>
+
+      </div>
+
+      <!-- DONE -->
+
+      <div class="column">
+
+        <h2>
+          ✅ Done
+          <span id="doneCount">0</span>
+        </h2>
+
+        <div class="task-list" id="done">
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <div id="delete">
+
+    <i class="fa-solid fa-trash"></i>
+  </div>
+
+  <script src="prac44.js"></script>
+
+</body>
+
+</html>
